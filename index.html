@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="site_title">بسمة الحسيني</title>
+    <link rel="icon" href="assets/icon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&family=Baloo+Bhaijaan+2:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav_about">نبذة عني</a></li>
+        <li><a href="#education" data-i18n="nav_education">التعليم</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">الخبرة</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">المهارات</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">المشاريع</a></li>
+        <li>
+          <a href="#certifications" data-i18n="nav_certifications">الشهادات</a>
+        </li>
+        <li><a href="#contact" data-i18n="nav_contact">تواصل معي</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="nav-icons">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="تبديل المظهر"
+            type="button"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button id="lang-toggle" class="lang-btn" type="button">
+            English
+          </button>
+        </div>
+        <button id="hamburger" aria-label="فتح القائمة" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu">
+      <div class="mobile-menu-controls">
+        <button
+          id="theme-toggle-mobile"
+          class="icon-btn icon-btn-ghost"
+          aria-label="تبديل المظهر"
+          type="button"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button
+          id="lang-toggle-mobile"
+          class="lang-btn lang-btn-ghost"
+          type="button"
+        >
+          EN
+        </button>
+      </div>
+      <a href="#about" data-i18n="nav_about">نبذة عني</a>
+      <a href="#education" data-i18n="nav_education">التعليم</a>
+      <a href="#experience" data-i18n="nav_experience">الخبرة</a>
+      <a href="#skills" data-i18n="nav_skills">المهارات</a>
+      <a href="#projects" data-i18n="nav_projects">المشاريع</a>
+      <a href="#certifications" data-i18n="nav_certifications">الشهادات</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
+    </div>
+
+    <!-- PROFILE / HERO -->
+    <section id="profile">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+
+      <p class="kicker" data-i18n="hero_kicker">مرحباً، أنا</p>
+      <h1 class="giant-title" data-i18n="hero_title">بسمة الحسيني!</h1>
+      <p class="role" data-i18n="hero_role">
+        خريجة نظم معلومات، شغوفة ببناء مواقع الويب وتطبيقات الجوال
+      </p>
+
+      <div class="btn-row">
+        <button
+          class="btn btn-pop"
+          onclick="window.open('./assets/Basma_Alhusayni_CV.pdf')"
+          data-i18n="hero_cv"
+        >
+          السيرة الذاتية
+        </button>
+        <button
+          class="btn btn-outline"
+          onclick="location.href = './#contact'"
+          data-i18n="hero_talk"
+        >
+          لنتحدث
+        </button>
+      </div>
+
+      <img
+        src="assets/sprout.svg"
+        class="doodle doodle-1"
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        src="assets/sprout.svg"
+        class="doodle doodle-2"
+        alt=""
+        aria-hidden="true"
+      />
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <p class="eyebrow" data-i18n="about_eyebrow">تعرّف علي أكثر</p>
+      <h2 class="section-title">
+        <span data-i18n="about_title">نبذة عني</span>
+        <img src="assets/squiggle.svg" class="squiggle" alt="" />
+      </h2>
+
+      <div class="about-wrap">
+        <div class="about-copy">
+          <p data-i18n="about_p1">
+            تخرجت مؤخرًا بدرجة البكالوريوس في نظم المعلومات من جامعة طيبة، بمعدل
+            تراكمي<strong>4.67 من 5.00</strong>، وحصلت على مرتبة الشرف الثانية.
+          </p>
+
+          <p data-i18n="about_p2">
+            خلال دراستي، اكتسبت خبرة عملية في تطوير الويب المتكامل، وتطوير
+            تطبيقات الجوال، وقواعد البيانات، وتحليل النظم، مع اهتمام كبير ببناء
+            برمجيات تُقدّم قيمة حقيقية للمستخدمين.
+          </p>
+
+          <p data-i18n="about_p3">
+            مشروع تخرجي، BioShield، يجمع بين الذكاء الاصطناعي وتطوير تطبيقات
+            الجوال لدعم الكشف عن أمراض النباتات والعناية بها. كما أكملت فترة
+            تدريب قمت خلالها ببناء لوحة تحكم تحليلية جاهزة للإنتاج باستخدام
+            تقنيات ويب حديثة. أبحث حاليًا عن فرص تتيح لي الاستمرار في التعلّم مع
+            الإسهام في منتجات ذات أثر حقيقي.
+          </p>
+        </div>
+
+        <div class="fact-stickers">
+          <div class="sticker sticker-yellow">
+            <span class="sticker-num" data-i18n="about_s1_num"
+              >4.67 المعدل</span
+            >
+            <span class="sticker-label" data-i18n="about_s1_label"
+              >من 5.00</span
+            >
+          </div>
+          <div class="sticker sticker-green">
+            <span class="sticker-num" data-i18n="about_s2_num"
+              >مرتبة الشرف</span
+            >
+            <span class="sticker-label" data-i18n="about_s2_label"
+              >الثانية، 2026</span
+            >
+          </div>
+          <div class="sticker sticker-blue">
+            <span class="sticker-num">86%</span>
+            <span class="sticker-label" data-i18n="about_s3_label"
+              >الإنجليزية (STEP)</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <p class="eyebrow" data-i18n="edu_eyebrow">خلفيتي الأكاديمية</p>
+      <h2 class="section-title" data-i18n="edu_title">التعليم</h2>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot tl-dot-green"></div>
+          <div class="tl-card">
+            <span class="tl-date" data-i18n="edu1_date">2021 – 2026</span>
+            <h3 data-i18n="edu1_title">بكالوريوس نظم المعلومات، جامعة طيبة</h3>
+            <p class="tl-org" data-i18n="edu1_org">
+              كلية علوم وهندسة الحاسب الآلي
+            </p>
+            <p data-i18n="edu1_desc">
+              تخرجت بامتياز مع مرتبة الشرف الثانية، بمعدل تراكمي 4.67 من 5.00.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <p class="eyebrow" data-i18n="exp_eyebrow">كيف اكتسبت الخبرة</p>
+      <h2 class="section-title" data-i18n="exp_title">الخبرة العملية</h2>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot tl-dot-coral"></div>
+          <div class="tl-card">
+            <span class="tl-date" data-i18n="exp1_date"
+              >يونيو – سبتمبر 2025</span
+            >
+            <h3 data-i18n="exp1_title">متدربة، حركة (Haraka)</h3>
+            <p class="tl-org" data-i18n="exp1_org">
+              المدينة المنورة، المملكة العربية السعودية
+            </p>
+            <p data-i18n="exp1_desc">
+              بنيت تطبيقات ويب باستخدام React وHTML وCSS وJS. اختبرت وربطت
+              واجهات برمجية عبر Postman، وأدرت البيانات في PostgreSQL، وسلّمت
+              لوحة تحكم تحليلية كمشروع ختامي.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <p class="eyebrow" data-i18n="skills_eyebrow">ما أقدمه</p>
+      <h2 class="section-title" data-i18n="skills_title">المهارات والأدوات</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3 data-i18n="skills_web">الويب</h3>
+          <div class="pill-row">
+            <span class="pill pill-primary">HTML</span
+            ><span class="pill pill-primary">CSS</span
+            ><span class="pill pill-primary">JavaScript</span
+            ><span class="pill pill-primary">TypeScript</span
+            ><span class="pill pill-primary">React</span
+            ><span class="pill pill-primary">ASP.NET</span
+            ><span class="pill pill-primary">C#</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills_mobile">الجوال</h3>
+          <div class="pill-row">
+            <span class="pill pill-green">Flutter</span
+            ><span class="pill pill-green">Dart</span>
+            <span class="pill pill-green">Java</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills_data">البيانات</h3>
+          <div class="pill-row">
+            <span class="pill pill-blue">SQL</span
+            ><span class="pill pill-blue">NoSQL</span
+            ><span class="pill pill-blue">Firebase</span
+            ><span class="pill pill-blue">PostgreSQL</span
+            ><span class="pill pill-blue">SQL Server</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills_tools">الأدوات</h3>
+          <div class="pill-row">
+            <span class="pill pill-yellow">Git</span
+            ><span class="pill pill-yellow">GitHub</span
+            ><span class="pill pill-yellow">Postman</span
+            ><span class="pill pill-yellow">REST APIs</span
+            ><span class="pill pill-yellow">VS Code</span
+            ><span class="pill pill-yellow">Android Studio</span>
+          </div>
+        </div>
+        <div class="skill-card skill-card-wide">
+          <h3 data-i18n="skills_also">مهارات إضافية</h3>
+          <div class="pill-row">
+            <span class="pill pill-outline" data-i18n="pill_pm"
+              >إدارة المشاريع</span
+            ><span class="pill pill-outline" data-i18n="pill_team"
+              >العمل الجماعي</span
+            ><span class="pill pill-outline" data-i18n="pill_sysan"
+              >تحليل النظم</span
+            ><span class="pill pill-outline" data-i18n="pill_process"
+              >رسم مسارات العمليات</span
+            ><span class="pill pill-outline" data-i18n="pill_analytical"
+              >التفكير التحليلي</span
+            ><span class="pill pill-outline" data-i18n="pill_comm"
+              >مهارات التواصل</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <p class="eyebrow" data-i18n="projects_eyebrow">أشياء قمت ببنائها</p>
+      <h2 class="section-title" data-i18n="projects_title">مشاريع أفتخر بها</h2>
+
+      <div class="project-grid">
+        <article class="project-card project-card-big">
+          <span class="project-tag" data-i18n="proj1_tag">مشروع التخرج</span>
+          <h3>BioShield</h3>
+          <p class="project-sub" data-i18n="proj1_sub">
+            كشف أمراض النبات والعناية بها باستخدام الذكاء الاصطناعي
+          </p>
+          <p data-i18n="proj1_desc">
+            تطبيق جوال يشخّص أمراض النباتات ويقترح طرق العناية، مبني على مسار
+            ذكاء اصطناعي من مرحلتين: الأولى تكتشف المشكلة، والثانية تصوغ خطة
+            العلاج. بالإضافة إلى ميزة استشارة الخبراء والمشاركة مع المجتمع.
+          </p>
+          <div class="pill-row">
+            <span class="pill pill-green">Flutter</span
+            ><span class="pill pill-green">Dart</span
+            ><span class="pill pill-green">Firebase</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://drive.google.com/file/d/1G6F0DwFnuPnyJBP89BVTIyjQR0L9Oovg/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener"
+            data-i18n="proj_video_link"
+            >شاهد العرض التوضيحي ←</a
+          >
+        </article>
+
+        <article class="project-card">
+          <span class="project-tag" data-i18n="proj2_tag">مشروع التدريب</span>
+          <h3 data-i18n="proj2_title">لوحة تحكم تحليلية</h3>
+          <p data-i18n="proj2_desc">
+            لوحة تحكم ويب بنيتها كمشروع نهائي لتدريبي في شركة حركة (Haraka)،
+            تحوّل البيانات التشغيلية الخام إلى شيء يستطيع الفريق قراءته والعمل
+            بناءً عليه فعليًا.
+          </p>
+          <div class="pill-row">
+            <span class="pill pill-blue">React</span
+            ><span class="pill pill-blue">PostgreSQL</span
+            ><span class="pill pill-blue">Postman</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://drive.google.com/file/d/1uuGIyc9-6BvZ2umHLQmYsmCh5EsaTeZX/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener"
+            data-i18n="proj_video_link"
+            >شاهد العرض التوضيحي ←</a
+          >
+        </article>
+
+        <article class="project-card">
+          <span class="project-tag" data-i18n="proj3_tag">مشاريع دراسية</span>
+          <h3 data-i18n="proj3_title">برمجة وتطوير ويب</h3>
+          <p data-i18n="proj3_desc">
+            مشاريع من فصلين لمادة الجافا، ومقررين لتطوير الويب，
+          </p>
+          <div class="pill-row">
+            <span class="pill pill-yellow">Java</span
+            ><span class="pill pill-yellow">HTML/CSS</span
+            ><span class="pill pill-yellow">JavaScript</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://github.com/Basma-Alhusayni?tab=repositories"
+            target="_blank"
+            rel="noopener"
+            data-i18n="proj3_link"
+            >تصفح مستودعات GitHub ←</a
+          >
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <p class="eyebrow" data-i18n="certs_eyebrow">أواصل التعلم</p>
+      <h2 class="section-title" data-i18n="certs_title">الشهادات</h2>
+
+      <div class="cert-row">
+        <div class="cert-card">
+          <h3 data-i18n="cert1_title">
+            تنظيف ومعالجة البيانات باستخدام Copilot في Excel
+          </h3>
+          <p data-i18n="cert1_issuer">
+            مايكروسوفت، عبر Coursera · صدرت في يوليو 2026
+          </p>
+          <a
+            class="project-link"
+            target="_blank"
+            rel="noopener"
+            href="./assets/Data Cleaning & Processing with Copilot in Excel.pdf"
+            data-i18n="cert_link"
+          >
+            عرض الشهادة ←
+          </a>
+        </div>
+        <div class="cert-card">
+          <h3 data-i18n="cert2_title">
+            معالجة البيانات والمعاملات في SQL Server
+          </h3>
+          <p data-i18n="cert2_issuer">
+            مايكروسوفت، عبر Coursera · صدرت في يوليو 2026
+          </p>
+          <a
+            class="project-link"
+            target="_blank"
+            rel="noopener"
+            href="./assets/Data Manipulation and Transactions in SQL Server.pdf"
+            data-i18n="cert_link"
+          >
+            عرض الشهادة ←
+          </a>
+        </div>
+        <div class="cert-card">
+          <h3 data-i18n="cert3_title">أساسيات SQL</h3>
+          <p data-i18n="cert3_issuer">
+            مايكروسوفت، عبر Coursera · صدرت في يوليو 2026
+          </p>
+          <a
+            class="project-link"
+            target="_blank"
+            rel="noopener"
+            href="./assets/SQL Foundations.pdf"
+            data-i18n="cert_link"
+          >
+            عرض الشهادة ←
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <p class="eyebrow" data-i18n="contact_eyebrow">لديك وظيفة أو مشروع؟</p>
+
+      <h2 class="section-title" data-i18n="contact_title">لنصنع شيئًا معًا</h2>
+
+      <p class="contact-copy" data-i18n="contact_copy">
+        أبحث حاليًا عن فرص عمل بدوام كامل في تطوير الويب وتطبيقات الجوال والحلول
+        القائمة على البيانات. إذا كنت تعتقد أن مهاراتي تتناسب مع فريقك أو
+        مشروعك، يسعدني التواصل معك.
+      </p>
+
+      <div class="contact-actions">
+        <div class="contact-links">
+          <a class="btn btn-pop" href="mailto:basmaalhusayni@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span>basmaalhusayni@gmail.com</span>
+          </a>
+
+          <a class="btn btn-outline" href="tel:+966551285955">
+            <i class="fa-solid fa-phone"></i>
+            <span dir="ltr">+966 55 128 5955</span>
+          </a>
+
+          <a
+            class="btn btn-outline social-btn github"
+            href="https://github.com/Basma-Alhusayni"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </a>
+
+          <a
+            class="btn btn-outline social-btn linkedin"
+            href="https://www.linkedin.com/in/basma-alhusayni"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p data-i18n="footer_text">
+        بواسطة بسمة الحسيني<br />المدينة المنورة، السعودية · 2026
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
