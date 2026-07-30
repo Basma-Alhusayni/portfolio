@@ -114,29 +114,58 @@ const translations = {
     ar: "تصفح مستودعات GitHub ←",
     en: "Browse GitHub repositories →",
   },
-
-  certs_eyebrow: { ar: "أواصل التعلم", en: "keeping the learning going" },
   certs_title: { ar: "الشهادات", en: "Certifications" },
-  cert1_title: {
-    ar: "تنظيف ومعالجة البيانات باستخدام Copilot في Excel",
-    en: "Data Cleaning & Processing with Copilot in Excel",
+  cert_hero_badge: { ar: "5 مقررات", en: "5 Courses" },
+  cert_hero_title: {
+    ar: "تحليل البيانات باستخدام SQL و Excel و Power BI",
+    en: "Data Analysis with SQL, Excel & Power BI",
   },
+  cert_hero_issuer: {
+    ar: "من مايكروسوفت، عبر Coursera <br> صدرت في يوليو 2026",
+    en: "By Microsoft, via Coursera <br> issued July, 2026",
+  },
+  cert_hero_desc: {
+    ar: "تخصص متكامل يغطي الاستعلام عن قواعد البيانات باستخدام SQL، وتحليل البيانات في Excel، وبناء لوحات تحكم تفاعلية باستخدام Power BI.",
+    en: "A complete specialization covering querying relational databases with SQL, analyzing data in Excel, and building interactive dashboards with Power BI.",
+  },
+
+  cert4_title: {
+    ar: "تحليل وتصور البيانات المتقدم باستخدام Copilot في Excel",
+    en: "Advanced Data Analysis & Visualization with Copilot in Excel",
+  },
+  cert4_issuer: {
+    ar: "من مايكروسوفت، عبر Coursera <br> صدرت في يوليو 2026",
+    en: "By Microsoft, via Coursera <br> issued July, 2026",
+  },
+  cert5_title: {
+    ar: "تحليل البيانات وتصورها باستخدام Power BI",
+    en: "Data Analysis and Visualization with Power BI",
+  },
+  cert5_issuer: {
+    ar: "من مايكروسوفت، عبر Coursera <br> صدرت في يوليو 2026",
+    en: "By Microsoft, via Coursera <br> issued July, 2026",
+  },
+  certs_eyebrow: { ar: "أواصل التعلم", en: "keeping the learning going" },
+  cert1_title: { ar: "أساسيات SQL", en: "SQL Foundations" },
   cert1_issuer: {
-    ar: "مايكروسوفت، عبر Coursera · صدرت في يوليو 2026",
-    en: "Microsoft, via Coursera · issued July, 2026",
+    ar: "من مايكروسوفت، عبر Coursera <br> صدرت في يونيو 2026",
+    en: "By Microsoft, via Coursera <br> issued June, 2026",
   },
   cert2_title: {
     ar: "معالجة البيانات والمعاملات في SQL Server",
     en: "Data Manipulation and Transactions in SQL Server",
   },
   cert2_issuer: {
-    ar: "مايكروسوفت، عبر Coursera · صدرت في يوليو 2026",
-    en: "Microsoft, via Coursera · issued July, 2026",
+    ar: "من مايكروسوفت، عبر Coursera <br> صدرت في يوليو 2026",
+    en: "By Microsoft, via Coursera <br> issued July, 2026",
   },
-  cert3_title: { ar: "أساسيات SQL", en: "SQL Foundations" },
+  cert3_title: {
+    ar: "تنظيف ومعالجة البيانات باستخدام Copilot في Excel",
+    en: "Data Cleaning & Processing with Copilot in Excel",
+  },
   cert3_issuer: {
-    ar: "مايكروسوفت، عبر Coursera · صدرت في يوليو 2026",
-    en: "Microsoft, via Coursera · issued July, 2026",
+    ar: "من مايكروسوفت، عبر Coursera <br/> صدرت في يوليو 2026",
+    en: "By Microsoft, via Coursera <br> issued July, 2026",
   },
   cert_link: { ar: "عرض الشهادة ←", en: "See certification →" },
 
@@ -154,7 +183,7 @@ const translations = {
   },
 
   footer_text: {
-    ar: "بواسطة بسمة الحسيني<br />المدينة المنورة، السعودية · 2026",
+    ar: "صنع بواسطة بسمة الحسيني<br />المدينة المنورة، السعودية · 2026",
     en: "Made by Basma Alhusayni<br />Madinah, Saudi Arabia · 2026",
   },
 };

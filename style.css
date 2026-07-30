@@ -14,6 +14,9 @@
   --yellow: #ffc93c;
   --pastel-green: #cfebd6;
   --pastel-blue: #d6e7f7;
+  --pastel-purple: #d8caff;
+  --pastel-yellow: #fff0c9;
+  --pastel-red: #ffdddd;
 
   --font-display: "Fredoka", sans-serif;
   --font-body: "Plus Jakarta Sans", sans-serif;
@@ -277,7 +280,7 @@ html[dir="rtl"] .eyebrow {
     border-color 0.25s ease;
 }
 .btn-pop {
-  background: var(--primary);
+  background: var(--pastel-purple);
   color: var(--ink-fixed);
   border-color: var(--ink-fixed);
   box-shadow: 5px 5px 0 var(--shadow-ink);
@@ -395,7 +398,7 @@ html[dir="rtl"] .eyebrow {
   color: var(--ink-fixed);
 }
 .sticker-yellow {
-  background: var(--yellow);
+  background: var(--pastel-yellow);
   transform: rotate(-2deg);
 }
 .sticker-green {
@@ -451,7 +454,7 @@ html[dir="rtl"] .eyebrow {
   background: var(--green);
 }
 .tl-dot-coral {
-  background: var(--primary);
+  background: var(--green);
 }
 .tl-card {
   background: var(--card);
@@ -512,8 +515,8 @@ html[dir="rtl"] .eyebrow {
   border: 2px solid var(--ink-fixed);
   color: var(--ink-fixed);
 }
-.pill-primary {
-  background: var(--primary);
+.pill-pastel-purple {
+  background: var(--pastel-purple);
 }
 .pill-green {
   background: var(--pastel-green);
@@ -521,8 +524,13 @@ html[dir="rtl"] .eyebrow {
 .pill-blue {
   background: var(--pastel-blue);
 }
-.pill-yellow {
-  background: var(--yellow);
+
+.pill-pastel-red {
+  background: var(--pastel-red);
+}
+
+.pill-pastel-yellow {
+  background: var(--pastel-yellow);
 }
 .pill-outline {
   background: var(--bg);
@@ -550,10 +558,6 @@ html[dir="rtl"] .eyebrow {
     box-shadow 0.2s ease,
     background-color 0.25s ease,
     border-color 0.25s ease;
-}
-.project-card:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 9px 9px 0 var(--shadow-ink);
 }
 .project-card-big {
   grid-column: 1 / -1;
@@ -588,11 +592,6 @@ html[dir="rtl"] .eyebrow {
   color: var(--accent-text);
 }
 
-.cert-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.6rem;
-}
 .cert-card {
   background: var(--card);
   border: 3px solid var(--ink);
@@ -606,6 +605,53 @@ html[dir="rtl"] .eyebrow {
     background-color 0.25s ease,
     border-color 0.25s ease;
 }
+.cert-hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  padding: 2.6rem 2.8rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 8px 8px 0 var(--shadow-ink);
+  position: relative;
+  overflow: hidden;
+}
+.cert-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  width: 10px;
+  height: 100%;
+  background: var(--primary);
+}
+.cert-hero-content {
+  flex: 1 1 60%;
+  min-width: 0;
+}
+.cert-hero-image {
+  flex: 0 0 280px;
+  max-width: 320px;
+}
+.cert-hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
+  display: block;
+}
+
+.cert-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+}
 .cert-card .project-link {
   margin-top: auto;
   align-self: flex-start;
@@ -613,6 +659,8 @@ html[dir="rtl"] .eyebrow {
 .cert-card h3 {
   font-size: 1.15rem;
   margin-bottom: 0.5rem;
+  width: 100%;
+  line-height: 1.4;
 }
 .cert-card p {
   font-size: 0.92rem;
@@ -667,10 +715,6 @@ html[dir="rtl"] .eyebrow {
   color: #181717;
 }
 
-.linkedin i {
-  color: #0a66c2;
-}
-
 html[data-theme="dark"] .github i {
   color: #f0f0f0;
 }
@@ -723,6 +767,15 @@ footer {
   }
   .cert-row {
     grid-template-columns: 1fr;
+  }
+  .cert-hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cert-hero-image {
+    flex: 0 0 auto;
+    max-width: 100%;
+    order: -1; /* image on top for mobile */
   }
   .doodle {
     display: none;
